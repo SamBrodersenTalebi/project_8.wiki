@@ -13,3 +13,6 @@ The objectives of the project were:
 * Add tests
 * Analyze performance by running the audit
 * Lastly write a documentation 
+
+## Starting the project
+Download the project from GitHub. After that run _npm install_ on the project. 
