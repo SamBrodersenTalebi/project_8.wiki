@@ -11,7 +11,12 @@ According to the report by minifying the js files you can save up to 0.15 second
 Lastly the accessibilty can be improved by writing alt text for objects and images, `<li>` elements contained within ordered/unordered list etc.
 
 ### Best practices
-* Errors logged to the console _Failed to load resource: the server responded with a status of 404 _ URL: /learn.json
+* Errors logged to the console "Failed to load resource: the server responded with a status of 404" URL: /learn.json
+
+### SEO
+* Missing `<meta name=description>` --> decreases search traffic
+* Does not use legible font sizes. The font size in the footer is < 12px
 
 # TodoListMe Audit
-Compare the two todos
+### Performance
+The TodoListMe page scores a much lower perfomance score of 48 compared to the other app. The problems are outlined in the metrics:
