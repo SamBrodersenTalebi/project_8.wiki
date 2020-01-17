@@ -8,8 +8,10 @@ Edit a todo by double clicking the todo you want to edit. After the edit is done
 Delete a todo by clicking the cross which will appear when hovering over the todo.
 
 ## Complete todo
+Complete a todo by clicking the checkbox. This will cross over the todo and the todo will no longer be active. 
 
 ## Clear completed todos
+When completing todos 
 
 ## View active, completed and all todos
 
