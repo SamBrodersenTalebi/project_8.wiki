@@ -8,7 +8,8 @@ The opportunities section outlines how to improve performance.
 ![image](https://user-images.githubusercontent.com/44803892/72594050-d6874e00-3906-11ea-9b33-bc1448636641.png)
 According to the report by minifying the js files you can save up to 0.15 seconds. The minification can be done using Terser which is a compression tool. 
 
-Lastly the accessibilty can be improved by writing alt text for objects and images, `<li>` elements contained within ordered/unordered list etc.
+### Accessibilty 
+* can be improved by writing alt text for objects and images, `<li>` elements contained within ordered/unordered list etc.
 
 ### Best practices
 * Errors logged to the console "Failed to load resource: the server responded with a status of 404" URL: /learn.json
@@ -33,6 +34,9 @@ Improve performance by minfiying JavaScript (one thing that is common among both
 ![image](https://user-images.githubusercontent.com/44803892/72597821-d723e280-390e-11ea-81bb-56d6f03fbb60.png)
 Both pages should reduce the length of the chains. You can reduce it by downloading all critical assets as early as possible.
 
-### Best practices
+### Accessibility
 * Improve contrast between foreground- and background color. The contrasts on the other page is greater --> easier for users to read the text. 
 * Both pages need to provide images with alt attributes
+* This page does not give unique id's --> may cause the first element to only be accessible. 
+
+### Best Practices
