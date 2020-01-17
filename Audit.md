@@ -23,7 +23,7 @@ This section outlines how to improve performance.
 * Missing `<meta name=description>` --> decreases search traffic
 * Does not use legible font sizes. The font size in the footer is < 12px
 
-# TodoListMe Audit
+# Comparision TodoListMe 
 ### Performance
 The TodoListMe page scores a much lower perfomance score of 48 compared to the other app. The problems are outlined in the metrics:
 ![image](https://user-images.githubusercontent.com/44803892/72596793-c1152280-390c-11ea-8078-66ab1e7f6a4c.png)
