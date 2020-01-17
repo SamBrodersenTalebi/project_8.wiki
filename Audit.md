@@ -49,3 +49,5 @@ Both pages should reduce the length of the chains. You can reduce it by download
 * Both sites should use HTTP/2
 
 ### SEO 
+* No `<meta name="viewport">` found
+* Both sites should use legible font sizes
