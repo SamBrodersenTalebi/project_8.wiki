@@ -5,10 +5,12 @@ The metrics of the To-do app covers the loading process of the site.
 It takes 2.0 s before the page is fully interactive. Furthermore the speed index is set at 2.0 s indicating that contents of the page takes 2 seconds to be visibly populated.
 
 **Opportunities**:
+
 This section outlines how to improve performance.
 ![image](https://user-images.githubusercontent.com/44803892/72594050-d6874e00-3906-11ea-9b33-bc1448636641.png)
 * Minify the js files, you can save up to 0.15 seconds. The minification can be done using Terser which is a compression tool.
 * Eliminate render-blocking resources. The base.css and index.css are both blocking the first paint of the page. 
+
 
 ### Accessibilty 
 * can be improved by writing alt text for objects and images 
@@ -43,3 +45,7 @@ Both pages should reduce the length of the chains. You can reduce it by download
 * This page does not give unique id's --> may cause the first element to only be accessible. 
 
 ### Best Practices
+* This site doesn't use HTTPS. Good practise to handle sensitive data.
+* Both sites should use HTTP/2
+
+### SEO 
