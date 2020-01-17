@@ -25,7 +25,11 @@ The TodoListMe page scores a much lower perfomance score of 48 compared to the o
 * 10.2 s before the page is minimally interactive compared to 2 s.
 * 480 ms of the longest task compared to 20 ms. This is 24 times slower.
 
-Some ways the site can improve its perfomance is by:
+**Opportunities:**
+![image](https://user-images.githubusercontent.com/44803892/72597261-a8593c80-390d-11ea-8401-1b33b3f80046.png)
+Improve performance by minfiying JavaScript (one thing that is common among both pages), change image format to JPEG etc.
+
+**Diagnostics:** 
 
 
 ### Best practices
