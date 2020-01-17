@@ -20,3 +20,12 @@ Lastly the accessibilty can be improved by writing alt text for objects and imag
 # TodoListMe Audit
 ### Performance
 The TodoListMe page scores a much lower perfomance score of 48 compared to the other app. The problems are outlined in the metrics:
+![image](https://user-images.githubusercontent.com/44803892/72596793-c1152280-390c-11ea-8078-66ab1e7f6a4c.png)
+* It takes 11.0 s for the page to become fully interactive compared to 2 s for the other to-do page.
+* 10.2 s before the page is minimally interactive compared to 2 s.
+* 480 ms of the longest task compared to 20 ms. This is 24 times slower.
+
+Some ways the site can improve its perfomance is by:
+
+
+### Best practices
