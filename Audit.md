@@ -9,7 +9,8 @@ The opportunities section outlines how to improve performance.
 According to the report by minifying the js files you can save up to 0.15 seconds. The minification can be done using Terser which is a compression tool. 
 
 ### Accessibilty 
-* can be improved by writing alt text for objects and images, `<li>` elements contained within ordered/unordered list etc.
+* can be improved by writing alt text for objects and images 
+* `<li>` elements should be contained within `<ol>` or `<ul>`.
 
 ### Best practices
 * Errors logged to the console "Failed to load resource: the server responded with a status of 404" URL: /learn.json
