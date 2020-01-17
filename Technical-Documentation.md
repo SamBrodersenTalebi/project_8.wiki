@@ -16,7 +16,9 @@ It is a software design pattern that is used to develop user interfaces. It is s
 Defines what a task is and what a list is. Both of these are the main components of the todo app.
 
 ### Prototypes:
-* Create: dsad
+* Create: creates a new item with a title and saves it in the storage object
+* Read: Finds and returns a model in storage. If no query is given it will return everything. You pass in a string or a number.
+
 
 Auto generate software documentation.
 This document explains all the functions. 
