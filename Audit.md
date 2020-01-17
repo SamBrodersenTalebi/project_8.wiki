@@ -30,6 +30,9 @@ The TodoListMe page scores a much lower perfomance score of 48 compared to the o
 Improve performance by minfiying JavaScript (one thing that is common among both pages), change image format to JPEG etc.
 
 **Diagnostics:** 
-
+![image](https://user-images.githubusercontent.com/44803892/72597821-d723e280-390e-11ea-81bb-56d6f03fbb60.png)
+Both pages should reduce the length of the chains. You can reduce it by downloading all critical assets as early as possible.
 
 ### Best practices
+* Improve contrast between foreground- and background color. The contrasts on the other page is greater --> easier for users to read the text. 
+* Both pages need to provide images with alt attributes
