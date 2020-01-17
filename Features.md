@@ -11,8 +11,10 @@ Delete a todo by clicking the cross which will appear when hovering over the tod
 Complete a todo by clicking the checkbox. This will cross over the todo and the todo will no longer be active. 
 
 ## Clear completed todos
-When completing todos 
+When completing todos. You can delete all todos that are completed by clicking the "clear completed button".  
 
 ## View active, completed and all todos
+View active, completed todos by clicking the buttons in the bottom.
+
 
 Each thing that the project can do from the user perspective
