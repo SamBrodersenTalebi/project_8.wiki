@@ -68,7 +68,7 @@ Creates a new client side storage object and will create an empty collection if 
 ### Template.js
 Sets up defaults for all the Template methods such as a default template
 
-####Prototypes:
+#### Prototypes:
 * **show**: Creates an <li> HTML string and returns it for placement in your app.
 * **itemCounter**: Displays a counter of how many to dos are left to complete
 * **clearCompletedButton**: Updates the text within the "Clear completed" button 
@@ -76,7 +76,7 @@ Sets up defaults for all the Template methods such as a default template
 ### Helper.js
 This file contains helper functions.
 
-####Functions:
+#### Functions:
 * **qs() / qsa()**: Get element(s) by CSS selector
 * **$on()**: addEventListener wrapper
 * **$delegate()**: Attach a handler to event for all elements that match the selector, now or in the future, based on a root element
