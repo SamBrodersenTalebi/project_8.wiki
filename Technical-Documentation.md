@@ -25,20 +25,20 @@ Defines what a task is and what a list is. Both of these are the main components
 * **removeAll**: Will remove ALL data from storage.
 * **getCount**: Returns a count of all todos.
 
-## View.js
+### View.js
 The View code will define what the todos and lists looks like visually.
 It has two simple entry points:
 * bind(eventName, handler).Takes a todo application event and registers the handler.
 * render(command, parameterObject). Renders the given command with the options
 
-## Controller.js
+### Controller.js
 The controller responds to the user input and performs interactions on the data model objects. The controller receives the input, optionally validates it and then passes the input to the model.
 
-### Parameters:
+#### Parameters:
 1. Model Object
 2. View Object
 
-### Prototypes:
+#### Prototypes:
 * **setView**: Loads and initialises the view
 * **showAll**: An event to fire on load. Will get all items and display them in the todo-list
 * **showActive**: Renders all active tasks
@@ -55,10 +55,10 @@ The controller responds to the user input and performs interactions on the data 
 * **_filter**: Re-filters the todo items, based on the active route.
 * **updateFilterState**: Simply updates the filter nav's selected states
 
-### Store.js
+#### Store.js
 Creates a new client side storage object and will create an empty collection if no collection already exists.
 
-### Prototypes:
+#### Prototypes:
 * **find**: Finds items based on a query given as a JS object
 * **findAll**: Will retrieve all data from the collection
 * **save**: Will save the given data to the DB. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
