@@ -12,6 +12,8 @@ It is a software design pattern that is used to develop user interfaces. It is s
 * Receives input and converts it to commands for the model/view.
 * Ties together the model and view
 
+# Files
+
 ## Model.js
 Defines what a task is and what a list is. Both of these are the main components of the todo app.
 
