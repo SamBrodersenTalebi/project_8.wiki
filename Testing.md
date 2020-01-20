@@ -19,6 +19,9 @@ Before each of the describe blocks this code will run:
 This will setup the view and model that will be passed into the controller. 
 **Specs:**
 1. _"should show entries on start-up"_: In this case we expect the todo to be defined and that view.render have been called with showEntries with the passed in todo. 
+2. _"should show active entries"_: Expect todo to be defined with a title and a completed property set to false(as it is active). Lastly I expect view.render to have been called with setFilter(active).
+3._"should show completed entries"_: This test is identical to test spec 2 however pass in completed to setFilter and set the completed property to true.
+4.
 
 ## Work pattern
 In this project I used the Test-driven development (TDD) approach. Main idea is that you write code then test it and check what error popped up. Lastly you fix that error. Repeat this cycle until all tests have passed. One other thing I did was to check if all tests failed when they should. This is done by passing the wrong arguments to the functions.
