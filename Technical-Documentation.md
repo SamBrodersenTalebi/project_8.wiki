@@ -23,6 +23,33 @@ Defines what a task is and what a list is. Both of these are the main components
 * **removeAll**: Will remove ALL data from storage.
 * **getCount**: Returns a count of all todos.
 
+## View.js
+The View code will define what the todos and lists looks like visually.
+It has two simple entry points:
+* bind(eventName, handler).Takes a todo application event and registers the handler.
+* render(command, parameterObject). Renders the given command with the options
+
+## Controller.js
+The controller responds to the user input and performs interactions on the data model objects. The controller receives the input, optionally validates it and then passes the input to the model.
+
+### Parameters:
+1. Model Object
+2. View Object
+
+### Prototypes:
+* **setView**: Loads and initialises the view
+* **showAll**: An event to fire on load. Will get all items and display them in the todo-list
+* **showActive**: Renders all active tasks
+* **showCompleted**: Renders all completed tasks
+* **addItem**: Adds new item to todo-list
+* **editItem**: Triggers the item editing mode.
+* **editItemSave**:Finishes the item editing mode successfully.
+* **editItemCancel**: Cancels the item editing mode.
+* **removeItem**:Remove item from the DOM and also remove it from storage.
+* **removeCompletedItems**: Will remove all completed items from the DOM and storage.
+* **toggleComplete**: Will toggle item between completed or active.
+* **toggleAll**: Will toggle all items to completed or active.
+* **updateCount**: Updates the pieces of the page which change depending on the remaining number of todos.
 
 Auto generate software documentation.
 This document explains all the functions. 
