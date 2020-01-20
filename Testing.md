@@ -1,6 +1,18 @@
+# Jasmine
+
+## Setup 
 This project uses Jasmine as the testing framework. 
 You run Jasmine by downloading it from github (https://github.com/jasmine/jasmine)
 After downloading jasmine run npm install in order to install the requisite Jasmine materials.
+
+## Running the tests
+All of the test are within the ControllerSpec.js file. 
+If you want to run the tests then open SpecRunner.html file in a browser.
+
+## Added tests 
+There have been written nine tests to the existing tests within the ControllerSpec.js file.
+
+
 
 
 Jasmine as testing framework.
