@@ -16,5 +16,11 @@ When completing todos. You can delete all todos that are completed by clicking t
 ## View active, completed and all todos
 View active, completed todos by clicking the buttons in the bottom.
 
+## Toggle all 
+Change the status of all active/completed todos when clicking the arrow down button. 
+
+## View number of active todos
+View the number of the active todos by looking at text that says "x items left" where x is the number of active todos.
+
 
 Each thing that the project can do from the user perspective
