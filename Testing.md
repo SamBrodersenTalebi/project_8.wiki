@@ -27,9 +27,3 @@ This will setup the view and model that will be passed into the controller.
 In this project I used the Test-driven development (TDD) approach. Main idea is that you write code then test it and check what error popped up. Lastly you fix that error. Repeat this cycle until all tests have passed. One other thing I did was to check if all tests failed when they should. This is done by passing the wrong arguments to the functions.
 
 
-
-Jasmine as testing framework.
-START: how to run the tests
-Describe the testing framework
-What are covered (what things have been tested for).
-Make note of process (explain the test) for example why I use that function how was it called why I pass that parameter etc.
