@@ -23,4 +23,3 @@ Change the status of all active/completed todos when clicking the arrow down but
 View the number of the active todos by looking at text that says "x items left" where x is the number of active todos.
 
 
-Each thing that the project can do from the user perspective
