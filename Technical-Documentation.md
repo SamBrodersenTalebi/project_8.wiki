@@ -50,6 +50,5 @@ The controller responds to the user input and performs interactions on the data 
 * **toggleComplete**: Will toggle item between completed or active.
 * **toggleAll**: Will toggle all items to completed or active.
 * **updateCount**: Updates the pieces of the page which change depending on the remaining number of todos.
-
-Auto generate software documentation.
-This document explains all the functions. 
+* **_filter**: Re-filters the todo items, based on the active route.
+* **updateFilterState**: Simply updates the filter nav's selected states
