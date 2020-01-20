@@ -14,10 +14,10 @@ It is a software design pattern that is used to develop user interfaces. It is s
 
 # Files
 
-## Model.js
+### Model.js
 Defines what a task is and what a list is. Both of these are the main components of the todo app.
 
-### Prototypes:
+#### Prototypes:
 * **create**: creates a new item with a title and saves it in the storage object
 * **read**: Finds and returns a model in storage. If no query is given it will return everything. You pass in a string or a number.
 * **update**: Updates a model by giving it an ID, data to update, and a callback to fire when the update is complete.
