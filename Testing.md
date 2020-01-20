@@ -13,6 +13,7 @@ If you want to run the tests then open SpecRunner.html file in a browser.
 
 ## Added tests 
 There have been written nine tests to the existing tests within the ControllerSpec.js file.
+![image](https://user-images.githubusercontent.com/44803892/72716052-dd65c900-3b71-11ea-8d99-3ca0d4f2908e.png)
 
 Before each of the describe blocks this code will run:
 1. _"should show entries on start-up"_:  
