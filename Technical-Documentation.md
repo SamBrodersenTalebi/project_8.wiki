@@ -55,7 +55,7 @@ The controller responds to the user input and performs interactions on the data 
 * **_filter**: Re-filters the todo items, based on the active route.
 * **updateFilterState**: Simply updates the filter nav's selected states
 
-#### Store.js
+### Store.js
 Creates a new client side storage object and will create an empty collection if no collection already exists.
 
 #### Prototypes:
@@ -64,3 +64,20 @@ Creates a new client side storage object and will create an empty collection if 
 * **save**: Will save the given data to the DB. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
 * **remove**: Will remove an item from the Store based on its ID
 * **drop**: Will drop all storage and start fresh
+
+### Template.js
+Sets up defaults for all the Template methods such as a default template
+
+####Prototypes:
+* **show**: Creates an <li> HTML string and returns it for placement in your app.
+* **itemCounter**: Displays a counter of how many to dos are left to complete
+* **clearCompletedButton**: Updates the text within the "Clear completed" button 
+
+### Helper.js
+This file contains helper functions.
+
+####Functions:
+* **qs() / qsa()**: Get element(s) by CSS selector
+* **$on()**: addEventListener wrapper
+* **$delegate()**: Attach a handler to event for all elements that match the selector, now or in the future, based on a root element
+* **$parent()**: Find the element's parent with the given tag name
