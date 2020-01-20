@@ -1,3 +1,8 @@
+This project uses Jasmine as the testing framework. 
+You run Jasmine by downloading it from github (https://github.com/jasmine/jasmine)
+After downloading jasmine run npm install in order to install the requisite Jasmine materials.
+
+
 Jasmine as testing framework.
 START: how to run the tests
 Describe the testing framework
