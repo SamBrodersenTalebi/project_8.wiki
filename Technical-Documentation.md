@@ -54,3 +54,13 @@ The controller responds to the user input and performs interactions on the data 
 * **updateCount**: Updates the pieces of the page which change depending on the remaining number of todos.
 * **_filter**: Re-filters the todo items, based on the active route.
 * **updateFilterState**: Simply updates the filter nav's selected states
+
+### Store.js
+Creates a new client side storage object and will create an empty collection if no collection already exists.
+
+### Prototypes:
+* **find**: Finds items based on a query given as a JS object
+* **findAll**: Will retrieve all data from the collection
+* **save**: Will save the given data to the DB. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties
+* **remove**: Will remove an item from the Store based on its ID
+* **drop**: Will drop all storage and start fresh
