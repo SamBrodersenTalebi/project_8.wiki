@@ -51,3 +51,5 @@ Both pages should reduce the length of the chains. You can reduce it by download
 ### SEO 
 * No `<meta name="viewport">` found
 * Both sites should use legible font sizes
+
+Frame opportunities. Testing on local server (limitation of testing), it going to affect performance as it is not on remote server. Limitations!
