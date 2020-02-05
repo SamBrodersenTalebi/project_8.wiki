@@ -52,4 +52,6 @@ Both pages should reduce the length of the chains. You can reduce it by download
 * No `<meta name="viewport">` found
 * Both sites should use legible font sizes
 
-Frame opportunities. Testing on local server (limitation of testing), it going to affect performance as it is not on remote server. Another limitation is that if the site contains add then it can affect the performance as well. Ad blocker also have an effect on the performance of the site.
+
+**Limitations:**
+Testing on local server (limitation of testing), it going to affect performance as it is not on remote server. Another limitation is that if the site contains add then it can affect the performance as well. Ad blocker also have an effect on the performance of the site.
