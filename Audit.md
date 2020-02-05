@@ -46,10 +46,10 @@ Both pages should reduce the length of the chains. You can reduce it by download
 
 ### Best Practices
 * This site doesn't use HTTPS. Good practise to handle sensitive data.
-* Both sites should use HTTP/2
+* Both sites should use HTTP/2 (Revision of the HTTP network protocol. HTTP/2 will make our applications faster, simpler, and more robust)
 
 ### SEO 
 * No `<meta name="viewport">` found
 * Both sites should use legible font sizes
 
-Frame opportunities. Testing on local server (limitation of testing), it going to affect performance as it is not on remote server. Limitations! With adds.
+Frame opportunities. Testing on local server (limitation of testing), it going to affect performance as it is not on remote server. Another limitation is that if the site contains add then it can affect the performance as well. Ad blocker also have an effect on the performance of the site.
